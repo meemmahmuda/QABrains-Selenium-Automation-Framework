@@ -1,0 +1,582 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="27" passed="27" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-26T21:23:52 BDT" name="Suite" finished-at="2026-12-26T21:31:28 BDT" duration-ms="455349">
+    <groups>
+    </groups>
+    <test started-at="2026-12-26T21:23:52 BDT" name="Test" finished-at="2026-12-26T21:31:28 BDT" duration-ms="455349">
+      <class name="Test.loginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Test.loginTest@327514f]" started-at="2026-12-26T21:23:53 BDT" name="setUp" finished-at="2026-12-26T21:23:57 BDT" duration-ms="4202" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="validLogin()[pri:1, instance:Test.loginTest@327514f]" started-at="2026-12-26T21:23:57 BDT" name="validLogin" finished-at="2026-12-26T21:24:05 BDT" duration-ms="7646" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLogin -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:Test.loginTest@327514f]" started-at="2026-12-26T21:24:05 BDT" name="tearDown" finished-at="2026-12-26T21:24:05 BDT" duration-ms="256" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=validLogin status=SUCCESS method=loginTest.validLogin()[pri:1, instance:Test.loginTest@327514f] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Test.loginTest@327514f]" started-at="2026-12-26T21:24:05 BDT" name="setUp" finished-at="2026-12-26T21:24:07 BDT" duration-ms="2075" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="emptyFieldLogin()[pri:2, instance:Test.loginTest@327514f]" started-at="2026-12-26T21:24:07 BDT" name="emptyFieldLogin" finished-at="2026-12-26T21:24:12 BDT" duration-ms="5281" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptyFieldLogin -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:Test.loginTest@327514f]" started-at="2026-12-26T21:24:12 BDT" name="tearDown" finished-at="2026-12-26T21:24:12 BDT" duration-ms="218" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=emptyFieldLogin status=SUCCESS method=loginTest.emptyFieldLogin()[pri:2, instance:Test.loginTest@327514f] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Test.loginTest@327514f]" started-at="2026-12-26T21:24:12 BDT" name="setUp" finished-at="2026-12-26T21:24:15 BDT" duration-ms="2164" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="logout()[pri:3, instance:Test.loginTest@327514f]" started-at="2026-12-26T21:24:15 BDT" name="logout" finished-at="2026-12-26T21:24:25 BDT" duration-ms="10750" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:Test.loginTest@327514f]" started-at="2026-12-26T21:24:25 BDT" name="tearDown" finished-at="2026-12-26T21:24:26 BDT" duration-ms="266" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=logout status=SUCCESS method=loginTest.logout()[pri:3, instance:Test.loginTest@327514f] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Test.loginTest@327514f]" started-at="2026-12-26T21:24:26 BDT" name="setUp" finished-at="2026-12-26T21:24:29 BDT" duration-ms="3138" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="invalidPasswordLogin()[pri:4, instance:Test.loginTest@327514f]" started-at="2026-12-26T21:24:29 BDT" name="invalidPasswordLogin" finished-at="2026-12-26T21:24:37 BDT" duration-ms="8076" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidPasswordLogin -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:Test.loginTest@327514f]" started-at="2026-12-26T21:24:37 BDT" name="tearDown" finished-at="2026-12-26T21:24:37 BDT" duration-ms="309" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=invalidPasswordLogin status=SUCCESS method=loginTest.invalidPasswordLogin()[pri:4, instance:Test.loginTest@327514f] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Test.loginTest@327514f]" started-at="2026-12-26T21:24:37 BDT" name="setUp" finished-at="2026-12-26T21:24:56 BDT" duration-ms="18441" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="invalidEmailLogin()[pri:5, instance:Test.loginTest@327514f]" started-at="2026-12-26T21:24:56 BDT" name="invalidEmailLogin" finished-at="2026-12-26T21:25:04 BDT" duration-ms="8127" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidEmailLogin -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:Test.loginTest@327514f]" started-at="2026-12-26T21:25:04 BDT" name="tearDown" finished-at="2026-12-26T21:25:04 BDT" duration-ms="184" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=invalidEmailLogin status=SUCCESS method=loginTest.invalidEmailLogin()[pri:5, instance:Test.loginTest@327514f] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Test.loginTest -->
+      <class name="Test.ECommerceTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Test.ECommerceTest@3a52dba3]" started-at="2026-12-26T21:27:10 BDT" name="setUp" finished-at="2026-12-26T21:27:12 BDT" duration-ms="2197" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="goToLoginPage()[pri:0, instance:Test.ECommerceTest@3a52dba3]" started-at="2026-12-26T21:27:12 BDT" name="goToLoginPage" finished-at="2026-12-26T21:27:14 BDT" duration-ms="1916" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToLoginPage -->
+        <test-method signature="openLoginPage()[pri:1, instance:Test.ECommerceTest@3a52dba3]" started-at="2026-12-26T21:27:14 BDT" name="openLoginPage" finished-at="2026-12-26T21:27:14 BDT" duration-ms="342" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLoginPage -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:Test.ECommerceTest@3a52dba3]" started-at="2026-12-26T21:27:14 BDT" name="tearDown" finished-at="2026-12-26T21:27:14 BDT" duration-ms="168" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=openLoginPage status=SUCCESS method=ECommerceTest.openLoginPage()[pri:1, instance:Test.ECommerceTest@3a52dba3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Test.ECommerceTest@3a52dba3]" started-at="2026-12-26T21:27:14 BDT" name="setUp" finished-at="2026-12-26T21:27:17 BDT" duration-ms="2180" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="goToLoginPage()[pri:0, instance:Test.ECommerceTest@3a52dba3]" started-at="2026-12-26T21:27:17 BDT" name="goToLoginPage" finished-at="2026-12-26T21:27:19 BDT" duration-ms="2000" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToLoginPage -->
+        <test-method signature="showPassword()[pri:2, instance:Test.ECommerceTest@3a52dba3]" started-at="2026-12-26T21:27:19 BDT" name="showPassword" finished-at="2026-12-26T21:27:19 BDT" duration-ms="793" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- showPassword -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:Test.ECommerceTest@3a52dba3]" started-at="2026-12-26T21:27:19 BDT" name="tearDown" finished-at="2026-12-26T21:27:20 BDT" duration-ms="330" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=showPassword status=SUCCESS method=ECommerceTest.showPassword()[pri:2, instance:Test.ECommerceTest@3a52dba3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Test.ECommerceTest@3a52dba3]" started-at="2026-12-26T21:27:20 BDT" name="setUp" finished-at="2026-12-26T21:27:32 BDT" duration-ms="11907" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="goToLoginPage()[pri:0, instance:Test.ECommerceTest@3a52dba3]" started-at="2026-12-26T21:27:32 BDT" name="goToLoginPage" finished-at="2026-12-26T21:27:34 BDT" duration-ms="1945" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToLoginPage -->
+        <test-method signature="hidePassword()[pri:3, instance:Test.ECommerceTest@3a52dba3]" started-at="2026-12-26T21:27:34 BDT" name="hidePassword" finished-at="2026-12-26T21:27:36 BDT" duration-ms="2095" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- hidePassword -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:Test.ECommerceTest@3a52dba3]" started-at="2026-12-26T21:27:36 BDT" name="tearDown" finished-at="2026-12-26T21:27:36 BDT" duration-ms="367" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=hidePassword status=SUCCESS method=ECommerceTest.hidePassword()[pri:3, instance:Test.ECommerceTest@3a52dba3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Test.ECommerceTest@3a52dba3]" started-at="2026-12-26T21:27:36 BDT" name="setUp" finished-at="2026-12-26T21:27:42 BDT" duration-ms="5779" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="goToLoginPage()[pri:0, instance:Test.ECommerceTest@3a52dba3]" started-at="2026-12-26T21:27:42 BDT" name="goToLoginPage" finished-at="2026-12-26T21:27:44 BDT" duration-ms="2570" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToLoginPage -->
+        <test-method signature="emptyFieldLogin()[pri:4, instance:Test.ECommerceTest@3a52dba3]" started-at="2026-12-26T21:27:44 BDT" name="emptyFieldLogin" finished-at="2026-12-26T21:27:47 BDT" duration-ms="2284" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptyFieldLogin -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:Test.ECommerceTest@3a52dba3]" started-at="2026-12-26T21:27:47 BDT" name="tearDown" finished-at="2026-12-26T21:27:47 BDT" duration-ms="203" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=emptyFieldLogin status=SUCCESS method=ECommerceTest.emptyFieldLogin()[pri:4, instance:Test.ECommerceTest@3a52dba3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Test.ECommerceTest@3a52dba3]" started-at="2026-12-26T21:27:47 BDT" name="setUp" finished-at="2026-12-26T21:28:04 BDT" duration-ms="17014" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="goToLoginPage()[pri:0, instance:Test.ECommerceTest@3a52dba3]" started-at="2026-12-26T21:28:04 BDT" name="goToLoginPage" finished-at="2026-12-26T21:28:05 BDT" duration-ms="1375" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToLoginPage -->
+        <test-method signature="validLogin()[pri:5, instance:Test.ECommerceTest@3a52dba3]" started-at="2026-12-26T21:28:05 BDT" name="validLogin" finished-at="2026-12-26T21:28:18 BDT" duration-ms="12602" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLogin -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:Test.ECommerceTest@3a52dba3]" started-at="2026-12-26T21:28:18 BDT" name="tearDown" finished-at="2026-12-26T21:28:18 BDT" duration-ms="217" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=validLogin status=SUCCESS method=ECommerceTest.validLogin()[pri:5, instance:Test.ECommerceTest@3a52dba3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Test.ECommerceTest -->
+      <class name="Test.FormSubmissionTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Test.FormSubmissionTest@2aceadd4]" started-at="2026-12-26T21:26:40 BDT" name="setUp" finished-at="2026-12-26T21:26:43 BDT" duration-ms="3112" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="emptyFieldSubmit()[pri:1, instance:Test.FormSubmissionTest@2aceadd4]" started-at="2026-12-26T21:26:43 BDT" name="emptyFieldSubmit" finished-at="2026-12-26T21:26:49 BDT" duration-ms="6608" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptyFieldSubmit -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:Test.FormSubmissionTest@2aceadd4]" started-at="2026-12-26T21:26:49 BDT" name="tearDown" finished-at="2026-12-26T21:26:49 BDT" duration-ms="201" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=emptyFieldSubmit status=SUCCESS method=FormSubmissionTest.emptyFieldSubmit()[pri:1, instance:Test.FormSubmissionTest@2aceadd4] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Test.FormSubmissionTest@2aceadd4]" started-at="2026-12-26T21:26:49 BDT" name="setUp" finished-at="2026-12-26T21:26:51 BDT" duration-ms="1959" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="validSubmit()[pri:2, instance:Test.FormSubmissionTest@2aceadd4]" started-at="2026-12-26T21:26:51 BDT" name="validSubmit" finished-at="2026-12-26T21:27:05 BDT" duration-ms="13328" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validSubmit -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:Test.FormSubmissionTest@2aceadd4]" started-at="2026-12-26T21:27:05 BDT" name="tearDown" finished-at="2026-12-26T21:27:05 BDT" duration-ms="200" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=validSubmit status=SUCCESS method=FormSubmissionTest.validSubmit()[pri:2, instance:Test.FormSubmissionTest@2aceadd4] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Test.FormSubmissionTest -->
+      <class name="Test.signupTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Test.signupTest@7a8c8dcf]" started-at="2026-12-26T21:25:04 BDT" name="setUp" finished-at="2026-12-26T21:25:06 BDT" duration-ms="2517" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="emptySignup()[pri:1, instance:Test.signupTest@7a8c8dcf]" started-at="2026-12-26T21:25:06 BDT" name="emptySignup" finished-at="2026-12-26T21:25:14 BDT" duration-ms="7271" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptySignup -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:Test.signupTest@7a8c8dcf]" started-at="2026-12-26T21:25:14 BDT" name="tearDown" finished-at="2026-12-26T21:25:14 BDT" duration-ms="189" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=emptySignup status=SUCCESS method=signupTest.emptySignup()[pri:1, instance:Test.signupTest@7a8c8dcf] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Test.signupTest@7a8c8dcf]" started-at="2026-12-26T21:25:14 BDT" name="setUp" finished-at="2026-12-26T21:25:16 BDT" duration-ms="2546" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="passwordValidation()[pri:2, instance:Test.signupTest@7a8c8dcf]" started-at="2026-12-26T21:25:16 BDT" name="passwordValidation" finished-at="2026-12-26T21:25:23 BDT" duration-ms="6999" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- passwordValidation -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:Test.signupTest@7a8c8dcf]" started-at="2026-12-26T21:25:23 BDT" name="tearDown" finished-at="2026-12-26T21:25:24 BDT" duration-ms="182" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=passwordValidation status=SUCCESS method=signupTest.passwordValidation()[pri:2, instance:Test.signupTest@7a8c8dcf] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Test.signupTest@7a8c8dcf]" started-at="2026-12-26T21:25:24 BDT" name="setUp" finished-at="2026-12-26T21:25:26 BDT" duration-ms="2544" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="passwordMismatch()[pri:3, instance:Test.signupTest@7a8c8dcf]" started-at="2026-12-26T21:25:26 BDT" name="passwordMismatch" finished-at="2026-12-26T21:25:33 BDT" duration-ms="7065" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- passwordMismatch -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:Test.signupTest@7a8c8dcf]" started-at="2026-12-26T21:25:33 BDT" name="tearDown" finished-at="2026-12-26T21:25:33 BDT" duration-ms="172" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=passwordMismatch status=SUCCESS method=signupTest.passwordMismatch()[pri:3, instance:Test.signupTest@7a8c8dcf] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Test.signupTest@7a8c8dcf]" started-at="2026-12-26T21:25:33 BDT" name="setUp" finished-at="2026-12-26T21:25:35 BDT" duration-ms="2141" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="successfulSignup()[pri:4, instance:Test.signupTest@7a8c8dcf]" started-at="2026-12-26T21:25:35 BDT" name="successfulSignup" finished-at="2026-12-26T21:25:45 BDT" duration-ms="9296" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- successfulSignup -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:Test.signupTest@7a8c8dcf]" started-at="2026-12-26T21:25:45 BDT" name="tearDown" finished-at="2026-12-26T21:25:45 BDT" duration-ms="180" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=successfulSignup status=SUCCESS method=signupTest.successfulSignup()[pri:4, instance:Test.signupTest@7a8c8dcf] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Test.signupTest -->
+      <class name="Test.FavoriteTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Test.FavoriteTest@2df3b89c]" started-at="2026-12-26T21:28:18 BDT" name="setUp" finished-at="2026-12-26T21:28:21 BDT" duration-ms="2550" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="addProductToFavorite()[pri:1, instance:Test.FavoriteTest@2df3b89c]" started-at="2026-12-26T21:28:21 BDT" name="addProductToFavorite" finished-at="2026-12-26T21:28:40 BDT" duration-ms="19352" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProductToFavorite -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:Test.FavoriteTest@2df3b89c]" started-at="2026-12-26T21:28:40 BDT" name="tearDown" finished-at="2026-12-26T21:28:40 BDT" duration-ms="223" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=addProductToFavorite status=SUCCESS method=FavoriteTest.addProductToFavorite()[pri:1, instance:Test.FavoriteTest@2df3b89c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Test.FavoriteTest -->
+      <class name="Test.CheckoutTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Test.CheckoutTest@70325e14]" started-at="2026-12-26T21:30:53 BDT" name="setUp" finished-at="2026-12-26T21:30:56 BDT" duration-ms="3441" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="completeOrder()[pri:0, instance:Test.CheckoutTest@70325e14]" started-at="2026-12-26T21:30:56 BDT" name="completeOrder" finished-at="2026-12-26T21:31:27 BDT" duration-ms="31012" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- completeOrder -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:Test.CheckoutTest@70325e14]" started-at="2026-12-26T21:31:27 BDT" name="tearDown" finished-at="2026-12-26T21:31:28 BDT" duration-ms="392" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=completeOrder status=SUCCESS method=CheckoutTest.completeOrder()[pri:0, instance:Test.CheckoutTest@70325e14] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Test.CheckoutTest -->
+      <class name="Test.DragAndDropTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Test.DragAndDropTest@24aed80c]" started-at="2026-12-26T21:27:05 BDT" name="setUp" finished-at="2026-12-26T21:27:08 BDT" duration-ms="2787" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="dragAndDrop()[pri:0, instance:Test.DragAndDropTest@24aed80c]" started-at="2026-12-26T21:27:08 BDT" name="dragAndDrop" finished-at="2026-12-26T21:27:10 BDT" duration-ms="1776" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dragAndDrop -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:Test.DragAndDropTest@24aed80c]" started-at="2026-12-26T21:27:10 BDT" name="tearDown" finished-at="2026-12-26T21:27:10 BDT" duration-ms="194" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=dragAndDrop status=SUCCESS method=DragAndDropTest.dragAndDrop()[pri:0, instance:Test.DragAndDropTest@24aed80c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Test.DragAndDropTest -->
+      <class name="Test.forgotPasswordTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Test.forgotPasswordTest@24269709]" started-at="2026-12-26T21:25:45 BDT" name="setUp" finished-at="2026-12-26T21:25:48 BDT" duration-ms="3386" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="openForgotPassword()[pri:1, instance:Test.forgotPasswordTest@24269709]" started-at="2026-12-26T21:25:48 BDT" name="openForgotPassword" finished-at="2026-12-26T21:25:59 BDT" duration-ms="10672" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openForgotPassword -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:Test.forgotPasswordTest@24269709]" started-at="2026-12-26T21:25:59 BDT" name="tearDown" finished-at="2026-12-26T21:25:59 BDT" duration-ms="196" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=openForgotPassword status=SUCCESS method=forgotPasswordTest.openForgotPassword()[pri:1, instance:Test.forgotPasswordTest@24269709] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Test.forgotPasswordTest@24269709]" started-at="2026-12-26T21:25:59 BDT" name="setUp" finished-at="2026-12-26T21:26:01 BDT" duration-ms="2191" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="emptyEmail()[pri:2, instance:Test.forgotPasswordTest@24269709]" started-at="2026-12-26T21:26:01 BDT" name="emptyEmail" finished-at="2026-12-26T21:26:17 BDT" duration-ms="15941" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptyEmail -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:Test.forgotPasswordTest@24269709]" started-at="2026-12-26T21:26:17 BDT" name="tearDown" finished-at="2026-12-26T21:26:18 BDT" duration-ms="196" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=emptyEmail status=SUCCESS method=forgotPasswordTest.emptyEmail()[pri:2, instance:Test.forgotPasswordTest@24269709] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Test.forgotPasswordTest@24269709]" started-at="2026-12-26T21:26:18 BDT" name="setUp" finished-at="2026-12-26T21:26:21 BDT" duration-ms="3650" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="validEmail()[pri:4, instance:Test.forgotPasswordTest@24269709]" started-at="2026-12-26T21:26:21 BDT" name="validEmail" finished-at="2026-12-26T21:26:39 BDT" duration-ms="18138" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validEmail -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:Test.forgotPasswordTest@24269709]" started-at="2026-12-26T21:26:39 BDT" name="tearDown" finished-at="2026-12-26T21:26:40 BDT" duration-ms="234" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=validEmail status=SUCCESS method=forgotPasswordTest.validEmail()[pri:4, instance:Test.forgotPasswordTest@24269709] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Test.forgotPasswordTest -->
+      <class name="Test.CartTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Test.CartTest@23348b5d]" started-at="2026-12-26T21:28:40 BDT" name="setUp" finished-at="2026-12-26T21:28:42 BDT" duration-ms="1841" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="login()[pri:0, instance:Test.CartTest@23348b5d]" started-at="2026-12-26T21:28:42 BDT" name="login" finished-at="2026-12-26T21:28:56 BDT" duration-ms="14064" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="addToCart()[pri:1, instance:Test.CartTest@23348b5d]" started-at="2026-12-26T21:28:56 BDT" name="addToCart" finished-at="2026-12-26T21:29:01 BDT" duration-ms="5183" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addToCart -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:Test.CartTest@23348b5d]" started-at="2026-12-26T21:29:01 BDT" name="tearDown" finished-at="2026-12-26T21:29:01 BDT" duration-ms="231" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=addToCart status=SUCCESS method=CartTest.addToCart()[pri:1, instance:Test.CartTest@23348b5d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Test.CartTest@23348b5d]" started-at="2026-12-26T21:29:01 BDT" name="setUp" finished-at="2026-12-26T21:29:03 BDT" duration-ms="1798" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="login()[pri:0, instance:Test.CartTest@23348b5d]" started-at="2026-12-26T21:29:03 BDT" name="login" finished-at="2026-12-26T21:29:17 BDT" duration-ms="13851" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="removeFromCart()[pri:2, instance:Test.CartTest@23348b5d]" started-at="2026-12-26T21:29:17 BDT" name="removeFromCart" finished-at="2026-12-26T21:29:22 BDT" duration-ms="5285" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- removeFromCart -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:Test.CartTest@23348b5d]" started-at="2026-12-26T21:29:22 BDT" name="tearDown" finished-at="2026-12-26T21:29:23 BDT" duration-ms="235" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=removeFromCart status=SUCCESS method=CartTest.removeFromCart()[pri:2, instance:Test.CartTest@23348b5d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Test.CartTest@23348b5d]" started-at="2026-12-26T21:29:23 BDT" name="setUp" finished-at="2026-12-26T21:29:26 BDT" duration-ms="3681" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="login()[pri:0, instance:Test.CartTest@23348b5d]" started-at="2026-12-26T21:29:26 BDT" name="login" finished-at="2026-12-26T21:29:40 BDT" duration-ms="13420" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="viewCartList()[pri:3, instance:Test.CartTest@23348b5d]" started-at="2026-12-26T21:29:40 BDT" name="viewCartList" finished-at="2026-12-26T21:29:46 BDT" duration-ms="5994" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- viewCartList -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:Test.CartTest@23348b5d]" started-at="2026-12-26T21:29:46 BDT" name="tearDown" finished-at="2026-12-26T21:29:46 BDT" duration-ms="229" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=viewCartList status=SUCCESS method=CartTest.viewCartList()[pri:3, instance:Test.CartTest@23348b5d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Test.CartTest@23348b5d]" started-at="2026-12-26T21:29:46 BDT" name="setUp" finished-at="2026-12-26T21:29:51 BDT" duration-ms="4619" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="login()[pri:0, instance:Test.CartTest@23348b5d]" started-at="2026-12-26T21:29:51 BDT" name="login" finished-at="2026-12-26T21:30:04 BDT" duration-ms="13581" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="removeFromCartListAndBack()[pri:4, instance:Test.CartTest@23348b5d]" started-at="2026-12-26T21:30:04 BDT" name="removeFromCartListAndBack" finished-at="2026-12-26T21:30:30 BDT" duration-ms="26051" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- removeFromCartListAndBack -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:Test.CartTest@23348b5d]" started-at="2026-12-26T21:30:30 BDT" name="tearDown" finished-at="2026-12-26T21:30:30 BDT" duration-ms="229" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=removeFromCartListAndBack status=SUCCESS method=CartTest.removeFromCartListAndBack()[pri:4, instance:Test.CartTest@23348b5d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Test.CartTest@23348b5d]" started-at="2026-12-26T21:30:30 BDT" name="setUp" finished-at="2026-12-26T21:30:32 BDT" duration-ms="1783" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="login()[pri:0, instance:Test.CartTest@23348b5d]" started-at="2026-12-26T21:30:32 BDT" name="login" finished-at="2026-12-26T21:30:47 BDT" duration-ms="14373" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="increaseAndDecreaseQuantity()[pri:5, instance:Test.CartTest@23348b5d]" started-at="2026-12-26T21:30:47 BDT" name="increaseAndDecreaseQuantity" finished-at="2026-12-26T21:30:53 BDT" duration-ms="5923" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- increaseAndDecreaseQuantity -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:Test.CartTest@23348b5d]" started-at="2026-12-26T21:30:53 BDT" name="tearDown" finished-at="2026-12-26T21:30:53 BDT" duration-ms="293" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=increaseAndDecreaseQuantity status=SUCCESS method=CartTest.increaseAndDecreaseQuantity()[pri:5, instance:Test.CartTest@23348b5d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Test.CartTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

@@ -1,0 +1,215 @@
+<html>
+<head>
+<title>TestNG:  Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>27/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Sat Dec 26 21:23:52 BDT 2026</td>
+</tr>
+<tr><td>Total time:</td><td>455 seconds (455349 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='Test.ECommerceTest.showPassword()'><b>showPassword</b><br>Test class: Test.ECommerceTest</td>
+<td></td>
+<td>0</td>
+<td>Test.ECommerceTest@3a52dba3</td></tr>
+<tr>
+<td title='Test.signupTest.passwordValidation()'><b>passwordValidation</b><br>Test class: Test.signupTest</td>
+<td></td>
+<td>6</td>
+<td>Test.signupTest@7a8c8dcf</td></tr>
+<tr>
+<td title='Test.CartTest.removeFromCartListAndBack()'><b>removeFromCartListAndBack</b><br>Test class: Test.CartTest</td>
+<td></td>
+<td>26</td>
+<td>Test.CartTest@23348b5d</td></tr>
+<tr>
+<td title='Test.FormSubmissionTest.emptyFieldSubmit()'><b>emptyFieldSubmit</b><br>Test class: Test.FormSubmissionTest</td>
+<td></td>
+<td>6</td>
+<td>Test.FormSubmissionTest@2aceadd4</td></tr>
+<tr>
+<td title='Test.CheckoutTest.completeOrder()'><b>completeOrder</b><br>Test class: Test.CheckoutTest</td>
+<td></td>
+<td>31</td>
+<td>Test.CheckoutTest@70325e14</td></tr>
+<tr>
+<td title='Test.ECommerceTest.emptyFieldLogin()'><b>emptyFieldLogin</b><br>Test class: Test.ECommerceTest</td>
+<td></td>
+<td>2</td>
+<td>Test.ECommerceTest@3a52dba3</td></tr>
+<tr>
+<td title='Test.loginTest.logout()'><b>logout</b><br>Test class: Test.loginTest</td>
+<td></td>
+<td>10</td>
+<td>Test.loginTest@327514f</td></tr>
+<tr>
+<td title='Test.signupTest.successfulSignup()'><b>successfulSignup</b><br>Test class: Test.signupTest</td>
+<td></td>
+<td>9</td>
+<td>Test.signupTest@7a8c8dcf</td></tr>
+<tr>
+<td title='Test.CartTest.removeFromCart()'><b>removeFromCart</b><br>Test class: Test.CartTest</td>
+<td></td>
+<td>5</td>
+<td>Test.CartTest@23348b5d</td></tr>
+<tr>
+<td title='Test.forgotPasswordTest.openForgotPassword()'><b>openForgotPassword</b><br>Test class: Test.forgotPasswordTest</td>
+<td></td>
+<td>10</td>
+<td>Test.forgotPasswordTest@24269709</td></tr>
+<tr>
+<td title='Test.loginTest.emptyFieldLogin()'><b>emptyFieldLogin</b><br>Test class: Test.loginTest</td>
+<td></td>
+<td>5</td>
+<td>Test.loginTest@327514f</td></tr>
+<tr>
+<td title='Test.loginTest.invalidEmailLogin()'><b>invalidEmailLogin</b><br>Test class: Test.loginTest</td>
+<td></td>
+<td>8</td>
+<td>Test.loginTest@327514f</td></tr>
+<tr>
+<td title='Test.signupTest.emptySignup()'><b>emptySignup</b><br>Test class: Test.signupTest</td>
+<td></td>
+<td>7</td>
+<td>Test.signupTest@7a8c8dcf</td></tr>
+<tr>
+<td title='Test.FormSubmissionTest.validSubmit()'><b>validSubmit</b><br>Test class: Test.FormSubmissionTest</td>
+<td></td>
+<td>13</td>
+<td>Test.FormSubmissionTest@2aceadd4</td></tr>
+<tr>
+<td title='Test.loginTest.validLogin()'><b>validLogin</b><br>Test class: Test.loginTest</td>
+<td></td>
+<td>7</td>
+<td>Test.loginTest@327514f</td></tr>
+<tr>
+<td title='Test.forgotPasswordTest.emptyEmail()'><b>emptyEmail</b><br>Test class: Test.forgotPasswordTest</td>
+<td></td>
+<td>15</td>
+<td>Test.forgotPasswordTest@24269709</td></tr>
+<tr>
+<td title='Test.forgotPasswordTest.validEmail()'><b>validEmail</b><br>Test class: Test.forgotPasswordTest</td>
+<td></td>
+<td>18</td>
+<td>Test.forgotPasswordTest@24269709</td></tr>
+<tr>
+<td title='Test.signupTest.passwordMismatch()'><b>passwordMismatch</b><br>Test class: Test.signupTest</td>
+<td></td>
+<td>7</td>
+<td>Test.signupTest@7a8c8dcf</td></tr>
+<tr>
+<td title='Test.ECommerceTest.openLoginPage()'><b>openLoginPage</b><br>Test class: Test.ECommerceTest</td>
+<td></td>
+<td>0</td>
+<td>Test.ECommerceTest@3a52dba3</td></tr>
+<tr>
+<td title='Test.ECommerceTest.validLogin()'><b>validLogin</b><br>Test class: Test.ECommerceTest</td>
+<td></td>
+<td>12</td>
+<td>Test.ECommerceTest@3a52dba3</td></tr>
+<tr>
+<td title='Test.CartTest.increaseAndDecreaseQuantity()'><b>increaseAndDecreaseQuantity</b><br>Test class: Test.CartTest</td>
+<td></td>
+<td>5</td>
+<td>Test.CartTest@23348b5d</td></tr>
+<tr>
+<td title='Test.ECommerceTest.hidePassword()'><b>hidePassword</b><br>Test class: Test.ECommerceTest</td>
+<td></td>
+<td>2</td>
+<td>Test.ECommerceTest@3a52dba3</td></tr>
+<tr>
+<td title='Test.CartTest.viewCartList()'><b>viewCartList</b><br>Test class: Test.CartTest</td>
+<td></td>
+<td>5</td>
+<td>Test.CartTest@23348b5d</td></tr>
+<tr>
+<td title='Test.CartTest.addToCart()'><b>addToCart</b><br>Test class: Test.CartTest</td>
+<td></td>
+<td>5</td>
+<td>Test.CartTest@23348b5d</td></tr>
+<tr>
+<td title='Test.DragAndDropTest.dragAndDrop()'><b>dragAndDrop</b><br>Test class: Test.DragAndDropTest</td>
+<td></td>
+<td>1</td>
+<td>Test.DragAndDropTest@24aed80c</td></tr>
+<tr>
+<td title='Test.loginTest.invalidPasswordLogin()'><b>invalidPasswordLogin</b><br>Test class: Test.loginTest</td>
+<td></td>
+<td>8</td>
+<td>Test.loginTest@327514f</td></tr>
+<tr>
+<td title='Test.FavoriteTest.addProductToFavorite()'><b>addProductToFavorite</b><br>Test class: Test.FavoriteTest</td>
+<td></td>
+<td>19</td>
+<td>Test.FavoriteTest@2df3b89c</td></tr>
+</table><p>
+</body>
+</html>
