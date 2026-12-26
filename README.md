@@ -33,7 +33,7 @@
 ### Test details
 ![Extent Report test list](Reports/test-details.png)
 
-📄 Full report: [`reports/ExtentReport.html`](reports/ExtentReport.html) (download and open in a browser)
+📄 Full report: [`reports/ExtentReport.html`](Reports/ExtentReport.html) (download and open in a browser)
 
 ## 🧪 Test coverage
 
