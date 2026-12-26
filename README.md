@@ -50,7 +50,7 @@
 | 💳 Checkout | 1 | Complete order and confirmation message |
 
 <details>
-<summary><b>See all 27 test cases</b></summary>
+<b>See all 27 test cases</b>
 
 | Module | Test methods |
 |---|---|
