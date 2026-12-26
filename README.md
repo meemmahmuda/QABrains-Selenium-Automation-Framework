@@ -31,7 +31,7 @@
 ![Extent Report dashboard](Reports/dashboard.png)
 
 ### Test details
-![Extent Report test list](reports/test-details.png)
+![Extent Report test list](Reports/test-details.png)
 
 📄 Full report: [`reports/ExtentReport.html`](reports/ExtentReport.html) (download and open in a browser)
 
