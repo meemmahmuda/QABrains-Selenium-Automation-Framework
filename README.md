@@ -28,7 +28,7 @@
 | **27** | ✅ **27** | **0** | **0** | 7 min 36 sec | 26 Dec 2026 |
 
 ### Dashboard
-![Extent Report dashboard](reports/dashboard.png)
+![Extent Report dashboard](Reports/dashboard.png)
 
 ### Test details
 ![Extent Report test list](reports/test-details.png)
