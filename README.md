@@ -49,8 +49,7 @@
 | 🛒 Cart | 5 | Add, remove, view, change quantity, return to shop |
 | 💳 Checkout | 1 | Complete order and confirmation message |
 
-<details>
-<b>See all 27 test cases</b>
+<summery><b>See all 27 test cases</b></summery>
 
 | Module | Test methods |
 |---|---|
